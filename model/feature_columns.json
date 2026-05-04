@@ -1,0 +1,20 @@
+[
+  "ph",
+  "ec",
+  "organic_carbon",
+  "nitrogen",
+  "phosphorus",
+  "potassium",
+  "zinc",
+  "iron",
+  "rainfall",
+  "temperature",
+  "crop_category_Cereal",
+  "crop_category_Fruit",
+  "crop_category_Oilseed",
+  "crop_category_Other",
+  "crop_category_Plantation crop",
+  "crop_category_Pulse/Legume",
+  "crop_category_Sugar crop",
+  "crop_category_Vegetable"
+]
